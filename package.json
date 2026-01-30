@@ -1,0 +1,15 @@
+{
+  "name": "weekly-review",
+  "version": "0.1.0",
+  "description": "CLI to generate weekly reviews from memory/journal files",
+  "main": "index.js",
+  "bin": {
+    "wr": "./bin/wr.js"
+  },
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": ["weekly", "review", "journal", "productivity", "cli"],
+  "author": "molty-assistant",
+  "license": "MIT"
+}
